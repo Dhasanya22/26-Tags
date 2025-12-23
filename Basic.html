@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Colouring Book</title>
+   <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Comic Sans MS", "Poppins", Arial, sans-serif;
+        background: linear-gradient(135deg, #ffecd2, #fcb69f, #a1c4fd, #c2e9fb);
+        background-size: 400% 400%;
+        animation: bgMove 10s ease infinite;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 20px;
+        color: #ff4d6d;
+        letter-spacing: 3px;
+        text-shadow: 2px 2px #ffd166;
+        font-size: 36px;
+    }
+
+    p {
+        color: #333;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .toolbox {
+        margin: 25px auto;
+        padding: 20px;
+        width: 320px;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .toolbox label {
+        font-weight: bold;
+        color: #4a148c;
+        font-size: 18px;
+    }
+
+    input[type="color"] {
+        width: 80px;
+        height: 45px;
+        border: none;
+        cursor: pointer;
+    }
+
+    table {
+        margin: 30px auto;
+        border-spacing: 20px;
+    }
+
+    td {
+        width: 170px;
+        height: 170px;
+        border-radius: 20px;
+        border: 4px dashed #ff6f00;
+        background: linear-gradient(to bottom, #ffffff, #fce4ec);
+        cursor: pointer;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        transition: transform 0.3s, background 0.3s;
+    }
+
+    td:hover {
+        transform: scale(1.15) rotate(2deg);
+        background: linear-gradient(to bottom, #fff176, #ffcc80);
+    }
+
+    img {
+        width: 90px;
+        height: 90px;
+        margin-top: 15px;
+    }
+
+    .caption {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+        color: #1a237e;
+        font-size: 18px;
+    }
+
+    footer {
+        margin-top: 40px;
+        padding: 10px;
+        font-size: 14px;
+        color: #444;
+        font-weight: bold;
+    }
+</style>
+
+</head>
+<body>
+<h1>My Colouring Book</h1>
+<p>Pick a colour and imagine colouring your favourite pictures 🎨</p>
+<div class="toolbox">
+    <label>Choose Colour:</label><br><br>
+    <input type="color">
+</div>
+<table>
+    <tr>
+        <td>
+            <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png">
+            <span class="caption">Flower</span>
+        </td>
+        <td>
+            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png">
+            <span class="caption">Star</span>
+        </td>
+        <td>
+            <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png">
+            <span class="caption">Heart</span>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png">
+            <span class="caption">Sun</span>
+        </td>
+        <td>
+            <img src="https://cdn-icons-png.flaticon.com/512/869/869844.png">
+            <span class="caption">Moon</span>
+        </td>
+        <td>
+            <img src="https://cdn-icons-png.flaticon.com/512/414/414825.png">
+            <span class="caption">Rainbow</span>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
